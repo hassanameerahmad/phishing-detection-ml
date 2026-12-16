@@ -1,0 +1,5 @@
+Model,Train Accuracy,CV Accuracy,CV Accuracy Std,CV Precision,CV Recall,CV F1,Gap (Train - CV)
+Logistic Regression,0.9228,0.9209,0.0023,0.9292,0.9168,0.9229,0.0019
+Decision Tree,0.9934,0.9201,0.0032,0.9277,0.9168,0.9221,0.0734
+KNN (k=5),0.952,0.9141,0.0065,0.9122,0.9226,0.9173,0.0379
+Dummy (baseline),0.5161,0.5161,0.0002,0.5161,1.0,0.6809,-0.0
